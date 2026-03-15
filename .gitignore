@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+synapse-1e64b-firebase-adminsdk-fbsvc-c8e9096e9a.json
